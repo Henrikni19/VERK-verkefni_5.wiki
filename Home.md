@@ -31,7 +31,7 @@ void loop()
 * b = það myndi ekki virka því að digital skynjari tekur bara við já eða nei, á meðan analog gefur tölu á milli einhverju renge-i.
 
 5.3
-*a = talan segir frá hversu hratt forritið les upplýsingar, ef maður breytir því, þá breytist les hraðinn.
+* a = talan segir frá hversu hratt forritið les upplýsingar, ef maður breytir því, þá breytist les hraðinn.
 
 5.4
-*a = map breytir range-inu á tölu.
+* a = map breytir range-inu á tölu.
