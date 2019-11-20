@@ -2,7 +2,8 @@
 5.1
 * a = þá slökknar ekki á ljósinu því að arduino inputið er tengt beint í 5V.
 * b = svo að hringrásin væri fullkomin.
-* c = ```c int buttonState = 0;
+* c = 
+```c int buttonState = 0;
 
 void setup()
 {
@@ -26,11 +27,11 @@ void loop()
 ```
 
 5.2
-* a =
-* b =
+* a = ADC breytir analog input i tölu, talan á milli 0 og 1024.
+* b = það myndi ekki virka því að digital skynjari tekur bara við já eða nei, á meðan analog gefur tölu á milli einhverju renge-i.
 
 5.3
-*a =
+*a = talan segir frá hversu hratt forritið les upplýsingar, ef maður breytir því, þá breytist les hraðinn.
 
 5.4
-*a =
+*a = map breytir range-inu á tölu.
